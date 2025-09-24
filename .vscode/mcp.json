@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "jira-server": {
+      "type": "stdio",
+      "command": "/opt/homebrew/bin/node",
+      "args": ["/Users/ashutmi2/Documents/Jira-MCP-Server/build/index.js"],
+      "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}
